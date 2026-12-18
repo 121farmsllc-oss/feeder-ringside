@@ -2,11 +2,11 @@
   "schema": 1,
   "product": "CME Live Cattle futures (LE)",
   "units": "USD per cwt (= cents per lb)",
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "priceType": "settle",
   "source": "Yahoo Finance (CME LE daily close)",
   "sourceShort": "CME data via Yahoo Finance",
-  "generatedAt": "2026-12-17T12:26:57Z",
+  "generatedAt": "2026-12-18T12:32:01Z",
   "contracts": [
     {
       "code": "Dec2026",
@@ -14,8 +14,8 @@
       "symbol": "LEZ26",
       "year": 2026,
       "month": 12,
-      "price": 215.275,
-      "date": "2026-12-16"
+      "price": 215.95,
+      "date": "2026-12-17"
     },
     {
       "code": "Feb2027",
@@ -23,8 +23,8 @@
       "symbol": "LEG27",
       "year": 2027,
       "month": 2,
-      "price": 218.225,
-      "date": "2026-12-16"
+      "price": 219.15,
+      "date": "2026-12-17"
     },
     {
       "code": "Apr2027",
@@ -32,8 +32,8 @@
       "symbol": "LEJ27",
       "year": 2027,
       "month": 4,
-      "price": 220.625,
-      "date": "2026-12-16"
+      "price": 221.375,
+      "date": "2026-12-17"
     },
     {
       "code": "Jun2027",
@@ -41,8 +41,8 @@
       "symbol": "LEM27",
       "year": 2027,
       "month": 6,
-      "price": 215.325,
-      "date": "2026-12-16"
+      "price": 216.1,
+      "date": "2026-12-17"
     },
     {
       "code": "Aug2027",
@@ -50,8 +50,8 @@
       "symbol": "LEQ27",
       "year": 2027,
       "month": 8,
-      "price": 210.75,
-      "date": "2026-12-16"
+      "price": 211.575,
+      "date": "2026-12-17"
     },
     {
       "code": "Oct2027",
@@ -59,8 +59,8 @@
       "symbol": "LEV27",
       "year": 2027,
       "month": 10,
-      "price": 207.825,
-      "date": "2026-12-16"
+      "price": 208.575,
+      "date": "2026-12-17"
     },
     {
       "code": "Dec2027",
@@ -68,8 +68,8 @@
       "symbol": "LEZ27",
       "year": 2027,
       "month": 12,
-      "price": 208.1,
-      "date": "2026-12-16"
+      "price": 208.825,
+      "date": "2026-12-17"
     },
     {
       "code": "Feb2028",
@@ -77,8 +77,8 @@
       "symbol": "LEG28",
       "year": 2028,
       "month": 2,
-      "price": 208.55,
-      "date": "2026-12-16"
+      "price": 209.125,
+      "date": "2026-12-17"
     },
     {
       "code": "Apr2028",
@@ -86,8 +86,8 @@
       "symbol": "LEJ28",
       "year": 2028,
       "month": 4,
-      "price": 208.85,
-      "date": "2026-12-16"
+      "price": 209.15,
+      "date": "2026-12-17"
     },
     {
       "code": "Jun2028",
@@ -95,8 +95,8 @@
       "symbol": "LEM28",
       "year": 2028,
       "month": 6,
-      "price": 203.075,
-      "date": "2026-12-16"
+      "price": 203.375,
+      "date": "2026-12-17"
     }
   ]
 }
