@@ -1,0 +1,504 @@
+{
+  "schema": 1,
+  "marketAveragesAsOf": "2026-12-21",
+  "asOf": "2026-12-21",
+  "weekLabel": "Dec 4–21, 2026",
+  "beefWeekLabel": "Dec 9–21, 2026",
+  "holsteinWeekLabel": "Dec 4–7, 2026",
+  "grade": "Beef Med/Lg 1 · Holstein dairy steers Large 3",
+  "source": "USDA AMS Livestock, Poultry & Grain Market News auction reports",
+  "sourceShort": "USDA AMS auction reports",
+  "generatedAt": "2026-12-24T01:28:39Z",
+  "footnote": "USDA AMS auction reports. Beef Med/Lg 1 (Dec 9–21, 2026): Joplin MO 12/21, OKC OK 12/14, Russell IA 12/14, Bassett NE 12/9, Kearney NE 12/16, Ogallala NE 12/17, Beaver OK 12/15, Torrington WY 12/16, Sioux Falls SD 12/21. Holstein/dairy steers Large 3 (Dec 4–7, 2026): East TN graded Holstein 12/4, Centennial CO dairy feeder 12/7. Head-weighted within each market, then averaged across markets. Holstein feeder heifers N/A. Not financial advice. Skipped: Knoxville IA (AMS_2151): latest report 2026-11-17 is 36 days old; skipped.",
+  "bands": [
+    {
+      "band": "300-400",
+      "lo": 300,
+      "hi": 400
+    },
+    {
+      "band": "400-500",
+      "lo": 400,
+      "hi": 500
+    },
+    {
+      "band": "500-600",
+      "lo": 500,
+      "hi": 600
+    },
+    {
+      "band": "600-700",
+      "lo": 600,
+      "hi": 700
+    },
+    {
+      "band": "700-800",
+      "lo": 700,
+      "hi": 800
+    },
+    {
+      "band": "800-900",
+      "lo": 800,
+      "hi": 900
+    },
+    {
+      "band": "900-1000",
+      "lo": 900,
+      "hi": 1000
+    }
+  ],
+  "beef": {
+    "steer": {
+      "300-400": 560.51,
+      "400-500": 490.31,
+      "500-600": 432.51,
+      "600-700": 380.04,
+      "700-800": 349.88,
+      "800-900": 322.98,
+      "900-1000": 309.81
+    },
+    "heifer": {
+      "300-400": 487.22,
+      "400-500": 426.37,
+      "500-600": 379.22,
+      "600-700": 344.45,
+      "700-800": 312.37,
+      "800-900": 297.19,
+      "900-1000": 282.01
+    }
+  },
+  "holstein": {
+    "steer": {
+      "300-400": 397.74,
+      "400-500": 345.33,
+      "500-600": 307.5,
+      "600-700": 285.09,
+      "700-800": 265.0,
+      "800-900": 240.0,
+      "900-1000": 240.0
+    },
+    "heifer": null
+  },
+  "midwest": {
+    "steer": {
+      "300-400": 553.69,
+      "400-500": 479.18,
+      "500-600": 420.85,
+      "600-700": 375.75,
+      "700-800": 347.25,
+      "800-900": 319.0,
+      "900-1000": 312.56
+    },
+    "heifer": {
+      "300-400": 471.06,
+      "400-500": 433.7,
+      "500-600": 384.39,
+      "600-700": 355.39,
+      "700-800": 305.59,
+      "800-900": 286.81,
+      "900-1000": 272.75
+    }
+  },
+  "detail": {
+    "beefSteer": {
+      "300-400": {
+        "avg": 560.51,
+        "min": 495.0,
+        "max": 608.19,
+        "n": 8,
+        "markets": [
+          "Joplin MO",
+          "OKC OK",
+          "Russell IA",
+          "Kearney NE",
+          "Ogallala NE",
+          "Beaver OK",
+          "Torrington WY",
+          "Sioux Falls SD"
+        ],
+        "flag": ""
+      },
+      "400-500": {
+        "avg": 490.31,
+        "min": 449.21,
+        "max": 512.63,
+        "n": 9,
+        "markets": [
+          "Joplin MO",
+          "OKC OK",
+          "Russell IA",
+          "Bassett NE",
+          "Kearney NE",
+          "Ogallala NE",
+          "Beaver OK",
+          "Torrington WY",
+          "Sioux Falls SD"
+        ],
+        "flag": ""
+      },
+      "500-600": {
+        "avg": 432.51,
+        "min": 411.52,
+        "max": 453.04,
+        "n": 9,
+        "markets": [
+          "Joplin MO",
+          "OKC OK",
+          "Russell IA",
+          "Bassett NE",
+          "Kearney NE",
+          "Ogallala NE",
+          "Beaver OK",
+          "Torrington WY",
+          "Sioux Falls SD"
+        ],
+        "flag": ""
+      },
+      "600-700": {
+        "avg": 380.04,
+        "min": 357.57,
+        "max": 404.72,
+        "n": 9,
+        "markets": [
+          "Joplin MO",
+          "OKC OK",
+          "Russell IA",
+          "Bassett NE",
+          "Kearney NE",
+          "Ogallala NE",
+          "Beaver OK",
+          "Torrington WY",
+          "Sioux Falls SD"
+        ],
+        "flag": ""
+      },
+      "700-800": {
+        "avg": 349.88,
+        "min": 337.66,
+        "max": 369.0,
+        "n": 9,
+        "markets": [
+          "Joplin MO",
+          "OKC OK",
+          "Russell IA",
+          "Bassett NE",
+          "Kearney NE",
+          "Ogallala NE",
+          "Beaver OK",
+          "Torrington WY",
+          "Sioux Falls SD"
+        ],
+        "flag": ""
+      },
+      "800-900": {
+        "avg": 322.98,
+        "min": 312.24,
+        "max": 327.01,
+        "n": 7,
+        "markets": [
+          "Joplin MO",
+          "OKC OK",
+          "Russell IA",
+          "Kearney NE",
+          "Ogallala NE",
+          "Beaver OK",
+          "Sioux Falls SD"
+        ],
+        "flag": ""
+      },
+      "900-1000": {
+        "avg": 309.81,
+        "min": 298.25,
+        "max": 318.33,
+        "n": 8,
+        "markets": [
+          "Joplin MO",
+          "OKC OK",
+          "Russell IA",
+          "Bassett NE",
+          "Kearney NE",
+          "Beaver OK",
+          "Torrington WY",
+          "Sioux Falls SD"
+        ],
+        "flag": ""
+      }
+    },
+    "beefHeifer": {
+      "300-400": {
+        "avg": 487.22,
+        "min": 448.45,
+        "max": 544.72,
+        "n": 7,
+        "markets": [
+          "Joplin MO",
+          "OKC OK",
+          "Russell IA",
+          "Ogallala NE",
+          "Beaver OK",
+          "Torrington WY",
+          "Sioux Falls SD"
+        ],
+        "flag": ""
+      },
+      "400-500": {
+        "avg": 426.37,
+        "min": 416.4,
+        "max": 435.15,
+        "n": 9,
+        "markets": [
+          "Joplin MO",
+          "OKC OK",
+          "Russell IA",
+          "Bassett NE",
+          "Kearney NE",
+          "Ogallala NE",
+          "Beaver OK",
+          "Torrington WY",
+          "Sioux Falls SD"
+        ],
+        "flag": ""
+      },
+      "500-600": {
+        "avg": 379.22,
+        "min": 355.95,
+        "max": 396.85,
+        "n": 9,
+        "markets": [
+          "Joplin MO",
+          "OKC OK",
+          "Russell IA",
+          "Bassett NE",
+          "Kearney NE",
+          "Ogallala NE",
+          "Beaver OK",
+          "Torrington WY",
+          "Sioux Falls SD"
+        ],
+        "flag": ""
+      },
+      "600-700": {
+        "avg": 344.45,
+        "min": 328.39,
+        "max": 362.48,
+        "n": 9,
+        "markets": [
+          "Joplin MO",
+          "OKC OK",
+          "Russell IA",
+          "Bassett NE",
+          "Kearney NE",
+          "Ogallala NE",
+          "Beaver OK",
+          "Torrington WY",
+          "Sioux Falls SD"
+        ],
+        "flag": ""
+      },
+      "700-800": {
+        "avg": 312.37,
+        "min": 285.0,
+        "max": 337.0,
+        "n": 9,
+        "markets": [
+          "Joplin MO",
+          "OKC OK",
+          "Russell IA",
+          "Bassett NE",
+          "Kearney NE",
+          "Ogallala NE",
+          "Beaver OK",
+          "Torrington WY",
+          "Sioux Falls SD"
+        ],
+        "flag": ""
+      },
+      "800-900": {
+        "avg": 297.19,
+        "min": 280.0,
+        "max": 316.0,
+        "n": 6,
+        "markets": [
+          "Joplin MO",
+          "Russell IA",
+          "Ogallala NE",
+          "Beaver OK",
+          "Torrington WY",
+          "Sioux Falls SD"
+        ],
+        "flag": ""
+      },
+      "900-1000": {
+        "avg": 282.01,
+        "min": 261.0,
+        "max": 306.55,
+        "n": 4,
+        "markets": [
+          "Russell IA",
+          "Beaver OK",
+          "Torrington WY",
+          "Sioux Falls SD"
+        ],
+        "flag": ""
+      }
+    },
+    "holsteinSteer": {
+      "300-400": {
+        "avg": 397.74,
+        "min": 362.5,
+        "max": 432.98,
+        "n": 2,
+        "markets": [
+          "East TN graded Holstein",
+          "Centennial CO dairy feeder"
+        ],
+        "flag": ""
+      },
+      "400-500": {
+        "avg": 345.33,
+        "min": 330.71,
+        "max": 359.95,
+        "n": 2,
+        "markets": [
+          "East TN graded Holstein",
+          "Centennial CO dairy feeder"
+        ],
+        "flag": ""
+      },
+      "500-600": {
+        "avg": 307.5,
+        "min": 305.0,
+        "max": 310.0,
+        "n": 2,
+        "markets": [
+          "East TN graded Holstein",
+          "Centennial CO dairy feeder"
+        ],
+        "flag": ""
+      },
+      "600-700": {
+        "avg": 285.09,
+        "min": 275.0,
+        "max": 295.18,
+        "n": 2,
+        "markets": [
+          "East TN graded Holstein",
+          "Centennial CO dairy feeder"
+        ],
+        "flag": ""
+      },
+      "700-800": {
+        "avg": 265.0,
+        "min": 265.0,
+        "max": 265.0,
+        "n": 1,
+        "markets": [
+          "Centennial CO dairy feeder"
+        ],
+        "flag": "THIN"
+      },
+      "800-900": {
+        "avg": 240.0,
+        "min": 240.0,
+        "max": 240.0,
+        "n": 1,
+        "markets": [
+          "Centennial CO dairy feeder"
+        ],
+        "flag": "THIN"
+      },
+      "900-1000": {
+        "avg": 240.0,
+        "min": 240.0,
+        "max": 240.0,
+        "n": 1,
+        "markets": [
+          "East TN graded Holstein"
+        ],
+        "flag": "THIN"
+      }
+    }
+  },
+  "sources": [
+    {
+      "id": "AMS_1245",
+      "market": "Joplin MO",
+      "title": "Joplin Regional Stockyards Feeder Cattle - Carthage, MO",
+      "date": "2026-12-21",
+      "class": "beef"
+    },
+    {
+      "id": "AMS_1280",
+      "market": "OKC OK",
+      "title": "Oklahoma National Stockyards Feeder Cattle - Oklahoma City, OK",
+      "date": "2026-12-14",
+      "class": "beef"
+    },
+    {
+      "id": "AMS_2159",
+      "market": "Russell IA",
+      "title": "Russell Livestock Feeder Cattle - Russell, IA",
+      "date": "2026-12-14",
+      "class": "beef"
+    },
+    {
+      "id": "AMS_1852",
+      "market": "Bassett NE",
+      "title": "Bassett Livestock Auction - Bassett, NE",
+      "date": "2026-12-09",
+      "class": "beef"
+    },
+    {
+      "id": "AMS_1848",
+      "market": "Kearney NE",
+      "title": "Huss Livestock Market - Kearney, NE",
+      "date": "2026-12-16",
+      "class": "beef"
+    },
+    {
+      "id": "AMS_1850",
+      "market": "Ogallala NE",
+      "title": "Ogallala Livestock Auction - Ogallala, NE",
+      "date": "2026-12-17",
+      "class": "beef"
+    },
+    {
+      "id": "AMS_3794",
+      "market": "Beaver OK",
+      "title": "Beaver Livestock Auction Feeder Cattle - Beaver, OK",
+      "date": "2026-12-15",
+      "class": "beef"
+    },
+    {
+      "id": "AMS_2103",
+      "market": "Torrington WY",
+      "title": "Torrington Livestock Feeder Cattle Auction - Torrington, WY",
+      "date": "2026-12-16",
+      "class": "beef"
+    },
+    {
+      "id": "AMS_2026",
+      "market": "Sioux Falls SD",
+      "title": "Sioux Falls Regional Cattle Auction - Worthing, SD",
+      "date": "2026-12-21",
+      "class": "beef"
+    },
+    {
+      "id": "AMS_2072",
+      "market": "East TN graded Holstein",
+      "title": "East Tennessee Livestock Center Graded Holstein Steer Sale - Sweetwater, TN",
+      "date": "2026-12-04",
+      "class": "holstein"
+    },
+    {
+      "id": "AMS_1898",
+      "market": "Centennial CO dairy feeder",
+      "title": "Centennial Livestock Monthly Dairy Feeder Cattle Sale - Fort Collins, CO",
+      "date": "2026-12-07",
+      "class": "holstein"
+    }
+  ],
+  "notes": [
+    "Knoxville IA (AMS_2151): latest report 2026-11-17 is 36 days old; skipped"
+  ]
+}

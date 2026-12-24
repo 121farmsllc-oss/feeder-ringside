@@ -25,3 +25,11 @@ The publishing token didn't have GitHub's `workflow` permission, so the workflow
 - **From a terminal:** run `gh auth refresh -h github.com -s workflow`, then `git mv ops/update-futures.yml .github/workflows/update-futures.yml && git commit -m "Enable futures workflow" && git push`.
 
 Until then, `futures.json` holds the Oct 2, 2026 settlements, entered by hand.
+
+## Cash feeder market averages
+
+- `market_averages.json` holds USDA AMS auction averages by weight band: beef-breed steers and heifers (Medium and Large 1) and Holstein/dairy steers (Dairy Steers Large 3). Holstein feeder heifers are N/A.
+- `scripts/update_market_averages.py` downloads the latest USDA AMS "Livestock Weighted Average Report" PDFs from `https://www.ams.usda.gov/mnreports/ams_<id>.pdf` and rebuilds the file. It needs Python 3.9+ and poppler's `pdftotext`. Beef markets: Joplin MO, Oklahoma City, Russell IA, Knoxville IA, Bassett NE, Kearney NE, Ogallala NE, Beaver OK, Torrington WY, Sioux Falls SD (latest report, 21 days old at most). Holstein: East Tennessee graded Holstein sale and Centennial CO monthly dairy feeder sale (45 days old at most).
+- It never invents prices. If fewer than 4 beef markets come back, the existing file is left alone and the script exits 2. A Holstein band with no recent lots is written as null and shows as N/A.
+- When hosted, `index.html` loads `market_averages.json` and keeps the newest copy on the device (`feederCattleMarketAvg_v1`). The page re-checks `futures.json` and `market_averages.json` when it comes back to the foreground (at most once every 30 seconds). The **↻ Refresh** button on the ring-side screen checks right away.
+- Run it locally: `python3 scripts/update_market_averages.py --dry-run`.
