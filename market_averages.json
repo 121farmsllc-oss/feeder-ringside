@@ -8,8 +8,8 @@
   "grade": "Beef Med/Lg 1 · Holstein dairy steers Large 3",
   "source": "USDA AMS Livestock, Poultry & Grain Market News auction reports",
   "sourceShort": "USDA AMS auction reports",
-  "generatedAt": "2026-12-24T01:28:39Z",
-  "footnote": "USDA AMS auction reports. Beef Med/Lg 1 (Dec 9–21, 2026): Joplin MO 12/21, OKC OK 12/14, Russell IA 12/14, Bassett NE 12/9, Kearney NE 12/16, Ogallala NE 12/17, Beaver OK 12/15, Torrington WY 12/16, Sioux Falls SD 12/21. Holstein/dairy steers Large 3 (Dec 4–7, 2026): East TN graded Holstein 12/4, Centennial CO dairy feeder 12/7. Head-weighted within each market, then averaged across markets. Holstein feeder heifers N/A. Not financial advice. Skipped: Knoxville IA (AMS_2151): latest report 2026-11-17 is 36 days old; skipped.",
+  "generatedAt": "2026-12-25T14:04:27Z",
+  "footnote": "USDA AMS auction reports. Beef Med/Lg 1 (Dec 9–21, 2026): Joplin MO 12/21, OKC OK 12/14, Russell IA 12/14, Bassett NE 12/9, Kearney NE 12/16, Ogallala NE 12/17, Beaver OK 12/15, Torrington WY 12/16, Sioux Falls SD 12/21. Holstein/dairy steers Large 3 (Dec 4–7, 2026): East TN graded Holstein 12/4, Centennial CO dairy feeder 12/7. Head-weighted within each market, then averaged across markets. Holstein feeder heifers N/A. Not financial advice. Skipped: Knoxville IA (AMS_2151): latest report 2026-11-17 is 38 days old; skipped.",
   "bands": [
     {
       "band": "300-400",
@@ -499,6 +499,6 @@
     }
   ],
   "notes": [
-    "Knoxville IA (AMS_2151): latest report 2026-11-17 is 36 days old; skipped"
+    "Knoxville IA (AMS_2151): latest report 2026-11-17 is 38 days old; skipped"
   ]
 }
