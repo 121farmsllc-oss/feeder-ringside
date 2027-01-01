@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "marketAveragesAsOf": "2026-12-21",
-  "asOf": "2026-12-21",
-  "weekLabel": "Dec 4–21, 2026",
-  "beefWeekLabel": "Dec 9–21, 2026",
+  "marketAveragesAsOf": "2026-12-30",
+  "asOf": "2026-12-30",
+  "weekLabel": "Dec 4–30, 2026",
+  "beefWeekLabel": "Dec 14–30, 2026",
   "holsteinWeekLabel": "Dec 4–7, 2026",
   "grade": "Beef Med/Lg 1 · Holstein dairy steers Large 3",
   "source": "USDA AMS Livestock, Poultry & Grain Market News auction reports",
   "sourceShort": "USDA AMS auction reports",
-  "generatedAt": "2026-12-25T14:04:27Z",
-  "footnote": "USDA AMS auction reports. Beef Med/Lg 1 (Dec 9–21, 2026): Joplin MO 12/21, OKC OK 12/14, Russell IA 12/14, Bassett NE 12/9, Kearney NE 12/16, Ogallala NE 12/17, Beaver OK 12/15, Torrington WY 12/16, Sioux Falls SD 12/21. Holstein/dairy steers Large 3 (Dec 4–7, 2026): East TN graded Holstein 12/4, Centennial CO dairy feeder 12/7. Head-weighted within each market, then averaged across markets. Holstein feeder heifers N/A. Not financial advice. Skipped: Knoxville IA (AMS_2151): latest report 2026-11-17 is 38 days old; skipped.",
+  "generatedAt": "2027-01-01T14:05:25Z",
+  "footnote": "USDA AMS auction reports. Beef Med/Lg 1 (Dec 14–30, 2026): Joplin MO 12/21, OKC OK 12/14, Russell IA 12/14, Bassett NE 12/30, Kearney NE 12/30, Ogallala NE 12/17, Beaver OK 12/15, Torrington WY 12/16, Sioux Falls SD 12/21. Holstein/dairy steers Large 3 (Dec 4–7, 2026): East TN graded Holstein 12/4, Centennial CO dairy feeder 12/7. Head-weighted within each market, then averaged across markets. Holstein feeder heifers N/A. Not financial advice. Skipped: Knoxville IA (AMS_2151): latest report 2026-11-17 is 45 days old; skipped.",
   "bands": [
     {
       "band": "300-400",
@@ -49,22 +49,22 @@
   ],
   "beef": {
     "steer": {
-      "300-400": 560.51,
-      "400-500": 490.31,
-      "500-600": 432.51,
-      "600-700": 380.04,
-      "700-800": 349.88,
-      "800-900": 322.98,
-      "900-1000": 309.81
+      "300-400": 569.87,
+      "400-500": 490.44,
+      "500-600": 433.36,
+      "600-700": 385.32,
+      "700-800": 353.79,
+      "800-900": 324.68,
+      "900-1000": 311.41
     },
     "heifer": {
-      "300-400": 487.22,
-      "400-500": 426.37,
-      "500-600": 379.22,
-      "600-700": 344.45,
-      "700-800": 312.37,
-      "800-900": 297.19,
-      "900-1000": 282.01
+      "300-400": 481.22,
+      "400-500": 422.55,
+      "500-600": 379.02,
+      "600-700": 345.26,
+      "700-800": 309.57,
+      "800-900": 298.56,
+      "900-1000": 282.59
     }
   },
   "holstein": {
@@ -102,15 +102,14 @@
   "detail": {
     "beefSteer": {
       "300-400": {
-        "avg": 560.51,
-        "min": 495.0,
+        "avg": 569.87,
+        "min": 531.69,
         "max": 608.19,
-        "n": 8,
+        "n": 7,
         "markets": [
           "Joplin MO",
           "OKC OK",
           "Russell IA",
-          "Kearney NE",
           "Ogallala NE",
           "Beaver OK",
           "Torrington WY",
@@ -119,8 +118,8 @@
         "flag": ""
       },
       "400-500": {
-        "avg": 490.31,
-        "min": 449.21,
+        "avg": 490.44,
+        "min": 462.27,
         "max": 512.63,
         "n": 9,
         "markets": [
@@ -137,9 +136,9 @@
         "flag": ""
       },
       "500-600": {
-        "avg": 432.51,
+        "avg": 433.36,
         "min": 411.52,
-        "max": 453.04,
+        "max": 461.04,
         "n": 9,
         "markets": [
           "Joplin MO",
@@ -155,9 +154,9 @@
         "flag": ""
       },
       "600-700": {
-        "avg": 380.04,
+        "avg": 385.32,
         "min": 357.57,
-        "max": 404.72,
+        "max": 424.7,
         "n": 9,
         "markets": [
           "Joplin MO",
@@ -173,9 +172,9 @@
         "flag": ""
       },
       "700-800": {
-        "avg": 349.88,
+        "avg": 353.79,
         "min": 337.66,
-        "max": 369.0,
+        "max": 386.09,
         "n": 9,
         "markets": [
           "Joplin MO",
@@ -191,9 +190,9 @@
         "flag": ""
       },
       "800-900": {
-        "avg": 322.98,
+        "avg": 324.68,
         "min": 312.24,
-        "max": 327.01,
+        "max": 335.13,
         "n": 7,
         "markets": [
           "Joplin MO",
@@ -207,15 +206,14 @@
         "flag": ""
       },
       "900-1000": {
-        "avg": 309.81,
+        "avg": 311.41,
         "min": 298.25,
-        "max": 318.33,
-        "n": 8,
+        "max": 322.94,
+        "n": 7,
         "markets": [
           "Joplin MO",
           "OKC OK",
           "Russell IA",
-          "Bassett NE",
           "Kearney NE",
           "Beaver OK",
           "Torrington WY",
@@ -226,14 +224,15 @@
     },
     "beefHeifer": {
       "300-400": {
-        "avg": 487.22,
-        "min": 448.45,
+        "avg": 481.22,
+        "min": 439.26,
         "max": 544.72,
-        "n": 7,
+        "n": 8,
         "markets": [
           "Joplin MO",
           "OKC OK",
           "Russell IA",
+          "Kearney NE",
           "Ogallala NE",
           "Beaver OK",
           "Torrington WY",
@@ -242,8 +241,8 @@
         "flag": ""
       },
       "400-500": {
-        "avg": 426.37,
-        "min": 416.4,
+        "avg": 422.55,
+        "min": 404.91,
         "max": 435.15,
         "n": 9,
         "markets": [
@@ -260,9 +259,9 @@
         "flag": ""
       },
       "500-600": {
-        "avg": 379.22,
+        "avg": 379.02,
         "min": 355.95,
-        "max": 396.85,
+        "max": 395.84,
         "n": 9,
         "markets": [
           "Joplin MO",
@@ -278,7 +277,7 @@
         "flag": ""
       },
       "600-700": {
-        "avg": 344.45,
+        "avg": 345.26,
         "min": 328.39,
         "max": 362.48,
         "n": 9,
@@ -296,7 +295,7 @@
         "flag": ""
       },
       "700-800": {
-        "avg": 312.37,
+        "avg": 309.57,
         "min": 285.0,
         "max": 337.0,
         "n": 9,
@@ -314,13 +313,14 @@
         "flag": ""
       },
       "800-900": {
-        "avg": 297.19,
+        "avg": 298.56,
         "min": 280.0,
         "max": 316.0,
-        "n": 6,
+        "n": 7,
         "markets": [
           "Joplin MO",
           "Russell IA",
+          "Kearney NE",
           "Ogallala NE",
           "Beaver OK",
           "Torrington WY",
@@ -329,12 +329,14 @@
         "flag": ""
       },
       "900-1000": {
-        "avg": 282.01,
+        "avg": 282.59,
         "min": 261.0,
         "max": 306.55,
-        "n": 4,
+        "n": 6,
         "markets": [
           "Russell IA",
+          "Bassett NE",
+          "Kearney NE",
           "Beaver OK",
           "Torrington WY",
           "Sioux Falls SD"
@@ -445,14 +447,14 @@
       "id": "AMS_1852",
       "market": "Bassett NE",
       "title": "Bassett Livestock Auction - Bassett, NE",
-      "date": "2026-12-09",
+      "date": "2026-12-30",
       "class": "beef"
     },
     {
       "id": "AMS_1848",
       "market": "Kearney NE",
       "title": "Huss Livestock Market - Kearney, NE",
-      "date": "2026-12-16",
+      "date": "2026-12-30",
       "class": "beef"
     },
     {
@@ -499,6 +501,6 @@
     }
   ],
   "notes": [
-    "Knoxville IA (AMS_2151): latest report 2026-11-17 is 38 days old; skipped"
+    "Knoxville IA (AMS_2151): latest report 2026-11-17 is 45 days old; skipped"
   ]
 }
